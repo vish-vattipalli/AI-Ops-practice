@@ -1,0 +1,13 @@
+role,classification,can_read
+data_engineer,Internal,True
+data_engineer,Confidential,True
+data_engineer,Restricted,True
+rag_app_user,Internal,True
+rag_app_user,Confidential,False
+rag_app_user,Restricted,False
+business_analyst,Internal,True
+business_analyst,Confidential,False
+business_analyst,Restricted,False
+platform_admin,Internal,True
+platform_admin,Confidential,True
+platform_admin,Restricted,True

@@ -1,0 +1,10 @@
+name: rag-week1
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - pytest
+  - pip
+  - pip:
+      - pyspark==3.5.1

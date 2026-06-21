@@ -1,0 +1,49 @@
+doc_id,title,department,doc_type,classification,source_system,owner,created_at
+D0001,Encryption Policy,Security,SOP,Confidential,sharepoint,security_owner_1,2025-04-08
+D0002,Data Retention Policy,Legal,Knowledge Article,Confidential,servicenow_kb,legal_owner_1,2025-03-02
+D0003,Service Desk Runbook,IT,Policy,Confidential,servicenow_kb,it_owner_4,2025-03-26
+D0004,Contract Renewal Checklist,Procurement,Knowledge Article,Internal,sharepoint,procurement_owner_3,2025-05-06
+D0005,Expense Approval Standard,Finance,SOP,Internal,confluence,finance_owner_4,2025-04-15
+D0006,Change Management Policy,IT,Runbook,Confidential,sharepoint,it_owner_4,2025-04-15
+D0007,Invoice Exception Handling,Finance,Policy,Restricted,servicenow_kb,finance_owner_4,2025-05-08
+D0008,Access Review SOP,Security,SOP,Confidential,google_drive,security_owner_2,2025-02-23
+D0009,Customer Refund Policy,Finance,SOP,Internal,confluence,finance_owner_3,2025-02-26
+D0010,Employee Data Handling Standard,HR,Knowledge Article,Confidential,google_drive,hr_owner_2,2025-05-25
+D0011,Compliance Evidence Standard,Legal,Runbook,Confidential,servicenow_kb,legal_owner_2,2025-05-21
+D0012,Change Management Policy,IT,Policy,Internal,sharepoint,it_owner_1,2025-05-14
+D0013,Employee Travel Policy,HR,Standard,Internal,google_drive,hr_owner_1,2025-02-13
+D0014,Compliance Evidence Standard,Legal,Policy,Internal,google_drive,legal_owner_1,2025-02-02
+D0015,Customer Refund Policy,Finance,Runbook,Confidential,google_drive,finance_owner_1,2025-03-02
+D0016,Quarter Close SOP,Finance,SOP,Restricted,google_drive,finance_owner_2,2025-03-20
+D0017,Incident Response Runbook,Security,Policy,Internal,google_drive,security_owner_4,2025-02-15
+D0018,Change Management Policy,IT,Runbook,Internal,google_drive,it_owner_2,2025-04-06
+D0019,Change Management Policy,IT,Knowledge Article,Confidential,servicenow_kb,it_owner_3,2025-05-11
+D0020,Employee Travel Policy,HR,Runbook,Internal,servicenow_kb,hr_owner_1,2025-01-09
+D0021,Employee Data Handling Standard,HR,SOP,Internal,servicenow_kb,hr_owner_1,2025-05-07
+D0022,Quarter Close SOP,Finance,Knowledge Article,Internal,sharepoint,finance_owner_4,2025-01-09
+D0023,Customer Refund Policy,Finance,SOP,Restricted,servicenow_kb,finance_owner_4,2025-03-23
+D0024,Vendor Onboarding SOP,Procurement,Runbook,Internal,sharepoint,procurement_owner_3,2025-02-12
+D0025,Cloud Security Standard,Security,Standard,Restricted,confluence,security_owner_2,2025-05-05
+D0026,Leave Management SOP,HR,Runbook,Restricted,confluence,hr_owner_1,2025-04-20
+D0027,Invoice Exception Handling,Finance,Standard,Restricted,confluence,finance_owner_1,2025-03-03
+D0028,Compliance Evidence Standard,Legal,Runbook,Confidential,sharepoint,legal_owner_1,2025-01-23
+D0029,Vendor Onboarding SOP,Procurement,Standard,Internal,servicenow_kb,procurement_owner_3,2025-03-04
+D0030,Employee Travel Policy,HR,Standard,Internal,confluence,hr_owner_4,2025-01-18
+D0031,Access Review SOP,Security,Standard,Restricted,servicenow_kb,security_owner_2,2025-02-01
+D0032,Change Management Policy,IT,Standard,Internal,servicenow_kb,it_owner_1,2025-04-20
+D0033,Privacy Request Runbook,Legal,Runbook,Internal,sharepoint,legal_owner_1,2025-03-05
+D0034,Onboarding Checklist,HR,Knowledge Article,Internal,google_drive,hr_owner_4,2025-04-07
+D0035,Customer Refund Policy,Finance,Runbook,Internal,servicenow_kb,finance_owner_4,2025-04-29
+D0036,Leave Management SOP,HR,SOP,Restricted,confluence,hr_owner_3,2025-01-21
+D0037,Cloud Security Standard,Security,Policy,Confidential,google_drive,security_owner_2,2025-01-14
+D0038,Change Management Policy,IT,Policy,Internal,google_drive,it_owner_4,2025-03-18
+D0039,Quarter Close SOP,Finance,Policy,Confidential,servicenow_kb,finance_owner_1,2025-04-09
+D0040,Contract Review SOP,Legal,Knowledge Article,Confidential,confluence,legal_owner_4,2025-02-24
+D0041,Change Management Policy,IT,Standard,Internal,servicenow_kb,it_owner_4,2025-03-06
+D0042,Customer Refund Policy,Finance,Knowledge Article,Internal,servicenow_kb,finance_owner_3,2025-02-16
+D0043,Incident Response Runbook,Security,Policy,Internal,confluence,security_owner_3,2025-03-29
+D0044,Privacy Request Runbook,Legal,Policy,Restricted,google_drive,legal_owner_3,2025-03-26
+D0045,Expense Approval Standard,Finance,Policy,Internal,google_drive,finance_owner_2,2025-04-20
+D0046,Compliance Evidence Standard,Legal,Knowledge Article,Confidential,servicenow_kb,legal_owner_2,2025-02-16
+D0047,Contract Renewal Checklist,Procurement,SOP,Restricted,confluence,procurement_owner_3,2025-01-21
+D0048,Backup Restore SOP,IT,Standard,Internal,confluence,it_owner_1,2025-05-14

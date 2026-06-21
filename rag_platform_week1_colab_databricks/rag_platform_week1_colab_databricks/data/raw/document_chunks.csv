@@ -1,0 +1,216 @@
+event_id,doc_id,chunk_id,event_type,event_ts,chunk_text,quality_score
+E0001_01,D0001,C0001_01,updated,2025-06-05 16:00:00,Encryption Policy: Requests must include a valid business justification and audit reference.,0.76
+E0001_02,D0001,C0001_02,created,2025-05-04 02:00:00,Encryption Policy: Sensitive records must be classified before downstream processing.,0.77
+E0001_03,D0001,C0001_03,reviewed,2025-05-30 18:00:00,Encryption Policy: The process must be logged for audit and operational tracking.,0.74
+E0002_01,D0002,C0002_01,reviewed,2025-04-06 04:00:00,Data Retention Policy: Exceptions require approval from the owning department and platform team.,0.78
+E0002_02,D0002,C0002_02,created,2025-03-09 18:00:00,Data Retention Policy: Exceptions require approval from the owning department and platform team.,0.79
+E0002_03,D0002,C0002_03,created,2025-04-08 18:00:00,Data Retention Policy: All production changes require validation evidence before release.,0.89
+E0003_01,D0003,C0003_01,created,2025-05-02 14:00:00,Service Desk Runbook: The process must be logged for audit and operational tracking.,0.8
+E0003_02,D0003,C0003_02,reviewed,2025-05-09 07:00:00,Service Desk Runbook: Access must follow least privilege and be reviewed quarterly.,0.72
+E0003_03,D0003,C0003_03,reviewed,2025-04-26 10:00:00,Service Desk Runbook: Access must follow least privilege and be reviewed quarterly.,0.91
+E0003_04,D0003,C0003_04,updated,2025-03-30 03:00:00,Service Desk Runbook: Exceptions require approval from the owning department and platform team.,0.85
+E0003_05,D0003,C0003_05,reviewed,2025-04-04 15:00:00,Service Desk Runbook: Requests must include a valid business justification and audit reference.,0.82
+E0003_06,D0003,C0003_06,reviewed,2025-05-01 10:00:00,Service Desk Runbook: All production changes require validation evidence before release.,0.8
+E0004_01,D0004,C0004_01,updated,2025-05-09 09:00:00,Contract Renewal Checklist: The runbook must include escalation contacts and recovery steps.,0.89
+E0004_02,D0004,C0004_02,created,2025-06-20 12:00:00,Contract Renewal Checklist: All production changes require validation evidence before release.,0.96
+E0004_03,D0004,C0004_03,updated,2025-07-05 14:00:00,Contract Renewal Checklist: Requests must include a valid business justification and audit reference.,0.8
+E0005_01,D0005,C0005_01,created,2025-04-20 05:00:00,Expense Approval Standard: Access must follow least privilege and be reviewed quarterly.,0.83
+E0005_02,D0005,C0005_02,reviewed,2025-06-06 13:00:00,Expense Approval Standard: Access must follow least privilege and be reviewed quarterly.,0.95
+E0005_03,D0005,C0005_03,created,2025-05-11 11:00:00,Expense Approval Standard: Sensitive records must be classified before downstream processing.,0.9
+E0005_04,D0005,C0005_04,reviewed,2025-04-24 02:00:00,Expense Approval Standard: The process must be logged for audit and operational tracking.,0.75
+E0005_05,D0005,C0005_05,updated,2025-04-29 00:00:00,Expense Approval Standard: Exceptions require approval from the owning department and platform team.,0.84
+E0005_06,D0005,C0005_06,reviewed,2025-05-03 00:00:00,Expense Approval Standard: All production changes require validation evidence before release.,0.74
+E0006_01,D0006,C0006_01,created,2025-05-10 12:00:00,Change Management Policy: Sensitive records must be classified before downstream processing.,0.73
+E0006_02,D0006,C0006_02,created,2025-04-27 02:00:00,Change Management Policy: The runbook must include escalation contacts and recovery steps.,0.99
+E0006_03,D0006,C0006_03,created,2025-04-22 10:00:00,Change Management Policy: Requests must include a valid business justification and audit reference.,0.87
+E0006_04,D0006,C0006_04,reviewed,2025-05-21 04:00:00,Change Management Policy: All production changes require validation evidence before release.,0.86
+E0006_05,D0006,C0006_05,created,2025-04-16 02:00:00,Change Management Policy: Sensitive records must be classified before downstream processing.,0.95
+E0006_06,D0006,C0006_06,updated,2025-05-25 08:00:00,Change Management Policy: All production changes require validation evidence before release.,0.98
+E0007_01,D0007,C0007_01,reviewed,2025-05-13 04:00:00,Invoice Exception Handling: All production changes require validation evidence before release.,0.73
+E0007_02,D0007,C0007_02,reviewed,2025-05-24 15:00:00,Invoice Exception Handling: Exceptions require approval from the owning department and platform team.,0.94
+E0007_03,D0007,C0007_03,created,2025-05-09 06:00:00,Invoice Exception Handling: All production changes require validation evidence before release.,0.98
+E0007_04,D0007,C0007_04,reviewed,2025-06-21 17:00:00,Invoice Exception Handling: Access must follow least privilege and be reviewed quarterly.,0.97
+E0007_05,D0007,C0007_05,reviewed,2025-07-02 02:00:00,Invoice Exception Handling: Access must follow least privilege and be reviewed quarterly.,0.9
+E0008_01,D0008,C0008_01,created,2025-04-16 12:00:00,Access Review SOP: The process must be logged for audit and operational tracking.,0.91
+E0008_02,D0008,C0008_02,created,2025-03-28 15:00:00,Access Review SOP: The document owner must review this control before approval.,0.8
+E0008_03,D0008,C0008_03,reviewed,2025-04-14 08:00:00,Access Review SOP: The process must be logged for audit and operational tracking.,0.84
+E0008_04,D0008,C0008_04,updated,2025-04-02 11:00:00,Access Review SOP: All production changes require validation evidence before release.,0.83
+E0009_01,D0009,C0009_01,reviewed,2025-04-06 19:00:00,Customer Refund Policy: The runbook must include escalation contacts and recovery steps.,0.94
+E0009_02,D0009,C0009_02,updated,2025-03-20 20:00:00,Customer Refund Policy: Requests must include a valid business justification and audit reference.,0.72
+E0009_03,D0009,C0009_03,updated,2025-04-17 06:00:00,Customer Refund Policy: Exceptions require approval from the owning department and platform team.,0.84
+E0009_04,D0009,C0009_04,updated,2025-04-17 20:00:00,Customer Refund Policy: Sensitive records must be classified before downstream processing.,0.8
+E0009_05,D0009,C0009_05,created,2025-03-23 02:00:00,Customer Refund Policy: Exceptions require approval from the owning department and platform team.,0.91
+E0009_06,D0009,C0009_06,reviewed,2025-02-27 04:00:00,Customer Refund Policy: The runbook must include escalation contacts and recovery steps.,0.87
+E0010_01,D0010,C0010_01,reviewed,2025-05-26 00:00:00,Employee Data Handling Standard: Requests must include a valid business justification and audit reference.,0.93
+E0010_02,D0010,C0010_02,created,2025-07-11 04:00:00,Employee Data Handling Standard: The process must be logged for audit and operational tracking.,0.83
+E0010_03,D0010,C0010_03,reviewed,2025-05-26 08:00:00,Employee Data Handling Standard: The process must be logged for audit and operational tracking.,0.76
+E0010_04,D0010,C0010_04,created,2025-06-14 08:00:00,Employee Data Handling Standard: Exceptions require approval from the owning department and platform team.,0.86
+E0011_01,D0011,C0011_01,created,2025-06-23 16:00:00,Compliance Evidence Standard: The runbook must include escalation contacts and recovery steps.,0.71
+E0011_02,D0011,C0011_02,created,2025-06-28 00:00:00,Compliance Evidence Standard: Exceptions require approval from the owning department and platform team.,0.93
+E0011_03,D0011,C0011_03,reviewed,2025-05-30 15:00:00,Compliance Evidence Standard: Requests must include a valid business justification and audit reference.,0.88
+E0011_04,D0011,C0011_04,created,2025-05-24 10:00:00,Compliance Evidence Standard: The runbook must include escalation contacts and recovery steps.,0.9
+E0012_01,D0012,C0012_01,updated,2025-06-18 00:00:00,Change Management Policy: Requests must include a valid business justification and audit reference.,0.92
+E0012_02,D0012,C0012_02,reviewed,2025-06-03 19:00:00,Change Management Policy: The process must be logged for audit and operational tracking.,0.98
+E0012_03,D0012,C0012_03,reviewed,2025-05-31 14:00:00,Change Management Policy: The runbook must include escalation contacts and recovery steps.,0.85
+E0012_04,D0012,C0012_04,reviewed,2025-07-13 07:00:00,Change Management Policy: Access must follow least privilege and be reviewed quarterly.,0.9
+E0012_05,D0012,C0012_05,updated,2025-07-10 06:00:00,Change Management Policy: Exceptions require approval from the owning department and platform team.,0.94
+E0012_06,D0012,C0012_06,reviewed,2025-05-21 12:00:00,Change Management Policy: Requests must include a valid business justification and audit reference.,0.83
+E0013_01,D0013,C0013_01,created,2025-02-22 08:00:00,Employee Travel Policy: The runbook must include escalation contacts and recovery steps.,0.96
+E0013_02,D0013,C0013_02,created,2025-04-01 03:00:00,Employee Travel Policy: The runbook must include escalation contacts and recovery steps.,0.82
+E0013_03,D0013,C0013_03,reviewed,2025-03-27 07:00:00,Employee Travel Policy: Sensitive records must be classified before downstream processing.,0.75
+E0013_04,D0013,C0013_04,updated,2025-03-10 10:00:00,Employee Travel Policy: All production changes require validation evidence before release.,0.82
+E0013_05,D0013,C0013_05,updated,2025-02-18 11:00:00,Employee Travel Policy: The runbook must include escalation contacts and recovery steps.,0.71
+E0014_01,D0014,C0014_01,created,2025-03-30 03:00:00,Compliance Evidence Standard: Access must follow least privilege and be reviewed quarterly.,0.72
+E0014_02,D0014,C0014_02,updated,2025-03-31 05:00:00,Compliance Evidence Standard: Exceptions require approval from the owning department and platform team.,0.78
+E0014_03,D0014,C0014_03,reviewed,2025-03-28 08:00:00,Compliance Evidence Standard: The runbook must include escalation contacts and recovery steps.,0.82
+E0014_04,D0014,C0014_04,updated,2025-02-22 02:00:00,Compliance Evidence Standard: Exceptions require approval from the owning department and platform team.,0.78
+E0015_01,D0015,C0015_01,reviewed,2025-03-18 03:00:00,Customer Refund Policy: All production changes require validation evidence before release.,0.83
+E0015_02,D0015,C0015_02,reviewed,2025-03-28 08:00:00,Customer Refund Policy: The document owner must review this control before approval.,0.88
+E0015_03,D0015,C0015_03,updated,2025-04-16 07:00:00,Customer Refund Policy: Exceptions require approval from the owning department and platform team.,0.97
+E0016_01,D0016,C0016_01,updated,2025-04-21 05:00:00,Quarter Close SOP: The document owner must review this control before approval.,0.78
+E0016_02,D0016,C0016_02,reviewed,2025-03-22 00:00:00,Quarter Close SOP: The process must be logged for audit and operational tracking.,0.71
+E0016_03,D0016,C0016_03,reviewed,2025-04-19 07:00:00,Quarter Close SOP: Requests must include a valid business justification and audit reference.,0.97
+E0016_04,D0016,C0016_04,reviewed,2025-05-11 20:00:00,Quarter Close SOP: The runbook must include escalation contacts and recovery steps.,0.83
+E0016_05,D0016,C0016_05,reviewed,2025-05-12 12:00:00,Quarter Close SOP: Access must follow least privilege and be reviewed quarterly.,0.98
+E0016_06,D0016,C0016_06,updated,2025-04-02 07:00:00,Quarter Close SOP: Exceptions require approval from the owning department and platform team.,0.8
+E0017_01,D0017,C0017_01,reviewed,2025-02-20 12:00:00,Incident Response Runbook: Access must follow least privilege and be reviewed quarterly.,0.95
+E0017_02,D0017,C0017_02,created,2025-03-02 09:00:00,Incident Response Runbook: Exceptions require approval from the owning department and platform team.,0.71
+E0017_03,D0017,C0017_03,updated,2025-03-04 14:00:00,Incident Response Runbook: All production changes require validation evidence before release.,0.7
+E0018_01,D0018,C0018_01,updated,2025-04-06 10:00:00,Change Management Policy: The runbook must include escalation contacts and recovery steps.,0.81
+E0018_02,D0018,C0018_02,created,2025-05-08 20:00:00,Change Management Policy: The document owner must review this control before approval.,0.76
+E0018_03,D0018,C0018_03,updated,2025-04-22 02:00:00,Change Management Policy: The document owner must review this control before approval.,0.74
+E0018_04,D0018,C0018_04,created,2025-04-07 09:00:00,Change Management Policy: The process must be logged for audit and operational tracking.,0.79
+E0019_01,D0019,C0019_01,reviewed,2025-05-29 19:00:00,Change Management Policy: The document owner must review this control before approval.,0.89
+E0019_02,D0019,C0019_02,reviewed,2025-07-07 16:00:00,Change Management Policy: Exceptions require approval from the owning department and platform team.,0.88
+E0019_03,D0019,C0019_03,reviewed,2025-06-28 16:00:00,Change Management Policy: The document owner must review this control before approval.,0.86
+E0019_04,D0019,C0019_04,created,2025-06-17 20:00:00,Change Management Policy: The document owner must review this control before approval.,0.77
+E0020_01,D0020,C0020_01,reviewed,2025-02-09 08:00:00,Employee Travel Policy: Requests must include a valid business justification and audit reference.,0.7
+E0020_02,D0020,C0020_02,reviewed,2025-03-09 16:00:00,Employee Travel Policy: Requests must include a valid business justification and audit reference.,0.96
+E0020_03,D0020,C0020_03,updated,2025-02-11 02:00:00,Employee Travel Policy: The runbook must include escalation contacts and recovery steps.,0.92
+E0020_04,D0020,C0020_04,reviewed,2025-03-01 02:00:00,Employee Travel Policy: The process must be logged for audit and operational tracking.,0.95
+E0021_01,D0021,C0021_01,created,2025-06-25 01:00:00,Employee Data Handling Standard: The process must be logged for audit and operational tracking.,0.88
+E0021_02,D0021,C0021_02,reviewed,2025-06-14 04:00:00,Employee Data Handling Standard: Access must follow least privilege and be reviewed quarterly.,0.8
+E0021_03,D0021,C0021_03,updated,2025-06-12 04:00:00,Employee Data Handling Standard: The document owner must review this control before approval.,0.7
+E0021_04,D0021,C0021_04,updated,2025-05-24 03:00:00,Employee Data Handling Standard: The runbook must include escalation contacts and recovery steps.,0.9
+E0021_05,D0021,C0021_05,updated,2025-06-21 16:00:00,Employee Data Handling Standard: The runbook must include escalation contacts and recovery steps.,0.78
+E0022_01,D0022,C0022_01,updated,2025-02-07 02:00:00,Quarter Close SOP: The runbook must include escalation contacts and recovery steps.,0.94
+E0022_02,D0022,C0022_02,created,2025-02-02 06:00:00,Quarter Close SOP: The process must be logged for audit and operational tracking.,0.97
+E0022_03,D0022,C0022_03,updated,2025-02-15 02:00:00,Quarter Close SOP: Access must follow least privilege and be reviewed quarterly.,0.74
+E0022_04,D0022,C0022_04,created,2025-01-17 19:00:00,Quarter Close SOP: Access must follow least privilege and be reviewed quarterly.,0.94
+E0022_05,D0022,C0022_05,updated,2025-02-23 11:00:00,Quarter Close SOP: The runbook must include escalation contacts and recovery steps.,0.77
+E0023_01,D0023,C0023_01,updated,2025-04-18 11:00:00,Customer Refund Policy: Requests must include a valid business justification and audit reference.,0.81
+E0023_02,D0023,C0023_02,created,2025-03-23 10:00:00,Customer Refund Policy: Sensitive records must be classified before downstream processing.,0.92
+E0023_03,D0023,C0023_03,updated,2025-05-22 06:00:00,Customer Refund Policy: Access must follow least privilege and be reviewed quarterly.,0.91
+E0023_04,D0023,C0023_04,updated,2025-04-15 02:00:00,Customer Refund Policy: Requests must include a valid business justification and audit reference.,0.81
+E0024_01,D0024,C0024_01,updated,2025-03-01 13:00:00,Vendor Onboarding SOP: The process must be logged for audit and operational tracking.,0.85
+E0024_02,D0024,C0024_02,reviewed,2025-04-03 13:00:00,Vendor Onboarding SOP: Sensitive records must be classified before downstream processing.,0.96
+E0024_03,D0024,C0024_03,reviewed,2025-03-19 06:00:00,Vendor Onboarding SOP: The document owner must review this control before approval.,0.91
+E0024_04,D0024,C0024_04,reviewed,2025-03-10 14:00:00,Vendor Onboarding SOP: Exceptions require approval from the owning department and platform team.,0.88
+E0025_01,D0025,C0025_01,updated,2025-05-26 09:00:00,Cloud Security Standard: Access must follow least privilege and be reviewed quarterly.,0.79
+E0025_02,D0025,C0025_02,created,2025-06-15 07:00:00,Cloud Security Standard: Sensitive records must be classified before downstream processing.,0.79
+E0025_03,D0025,C0025_03,reviewed,2025-05-15 20:00:00,Cloud Security Standard: The process must be logged for audit and operational tracking.,0.75
+E0025_04,D0025,C0025_04,updated,2025-07-01 15:00:00,Cloud Security Standard: The runbook must include escalation contacts and recovery steps.,0.86
+E0025_05,D0025,C0025_05,created,2025-06-22 14:00:00,Cloud Security Standard: The process must be logged for audit and operational tracking.,0.82
+E0025_06,D0025,C0025_06,updated,2025-05-10 05:00:00,Cloud Security Standard: Requests must include a valid business justification and audit reference.,0.8
+E0026_01,D0026,C0026_01,updated,2025-05-16 16:00:00,Leave Management SOP: Access must follow least privilege and be reviewed quarterly.,0.76
+E0026_02,D0026,C0026_02,created,2025-06-07 01:00:00,Leave Management SOP: All production changes require validation evidence before release.,0.84
+E0026_03,D0026,C0026_03,created,2025-06-02 16:00:00,Leave Management SOP: The process must be logged for audit and operational tracking.,0.85
+E0026_04,D0026,C0026_04,updated,2025-05-07 07:00:00,Leave Management SOP: The runbook must include escalation contacts and recovery steps.,0.81
+E0026_05,D0026,C0026_05,reviewed,2025-05-09 00:00:00,Leave Management SOP: Sensitive records must be classified before downstream processing.,0.74
+E0026_06,D0026,C0026_06,created,2025-06-07 15:00:00,Leave Management SOP: The runbook must include escalation contacts and recovery steps.,0.98
+E0027_01,D0027,C0027_01,reviewed,2025-03-12 16:00:00,Invoice Exception Handling: Requests must include a valid business justification and audit reference.,0.98
+E0027_02,D0027,C0027_02,created,2025-04-16 20:00:00,Invoice Exception Handling: The runbook must include escalation contacts and recovery steps.,0.95
+E0027_03,D0027,C0027_03,created,2025-04-07 01:00:00,Invoice Exception Handling: Exceptions require approval from the owning department and platform team.,0.7
+E0027_04,D0027,C0027_04,created,2025-04-08 01:00:00,Invoice Exception Handling: Access must follow least privilege and be reviewed quarterly.,0.89
+E0028_01,D0028,C0028_01,created,2025-02-25 18:00:00,Compliance Evidence Standard: Access must follow least privilege and be reviewed quarterly.,0.76
+E0028_02,D0028,C0028_02,updated,2025-03-14 19:00:00,Compliance Evidence Standard: Access must follow least privilege and be reviewed quarterly.,0.7
+E0028_03,D0028,C0028_03,updated,2025-02-09 10:00:00,Compliance Evidence Standard: The process must be logged for audit and operational tracking.,0.89
+E0028_04,D0028,C0028_04,updated,2025-02-25 07:00:00,Compliance Evidence Standard: The document owner must review this control before approval.,0.86
+E0028_05,D0028,C0028_05,created,2025-03-09 20:00:00,Compliance Evidence Standard: The document owner must review this control before approval.,0.79
+E0029_01,D0029,C0029_01,reviewed,2025-03-06 10:00:00,Vendor Onboarding SOP: All production changes require validation evidence before release.,0.91
+E0029_02,D0029,C0029_02,reviewed,2025-03-29 06:00:00,Vendor Onboarding SOP: Access must follow least privilege and be reviewed quarterly.,0.7
+E0029_03,D0029,C0029_03,created,2025-04-27 16:00:00,Vendor Onboarding SOP: The runbook must include escalation contacts and recovery steps.,0.72
+E0029_04,D0029,C0029_04,updated,2025-03-23 06:00:00,Vendor Onboarding SOP: The process must be logged for audit and operational tracking.,0.77
+E0029_05,D0029,C0029_05,reviewed,2025-04-21 09:00:00,Vendor Onboarding SOP: The runbook must include escalation contacts and recovery steps.,0.73
+E0029_06,D0029,C0029_06,reviewed,2025-03-15 07:00:00,Vendor Onboarding SOP: The document owner must review this control before approval.,0.84
+E0030_01,D0030,C0030_01,reviewed,2025-01-29 12:00:00,Employee Travel Policy: All production changes require validation evidence before release.,0.83
+E0030_02,D0030,C0030_02,created,2025-01-25 02:00:00,Employee Travel Policy: All production changes require validation evidence before release.,0.97
+E0030_03,D0030,C0030_03,created,2025-01-29 20:00:00,Employee Travel Policy: The runbook must include escalation contacts and recovery steps.,0.97
+E0031_01,D0031,C0031_01,created,2025-02-06 08:00:00,Access Review SOP: Sensitive records must be classified before downstream processing.,0.72
+E0031_02,D0031,C0031_02,updated,2025-03-08 06:00:00,Access Review SOP: Access must follow least privilege and be reviewed quarterly.,0.81
+E0031_03,D0031,C0031_03,updated,2025-02-06 01:00:00,Access Review SOP: The process must be logged for audit and operational tracking.,0.9
+E0032_01,D0032,C0032_01,updated,2025-06-10 20:00:00,Change Management Policy: The document owner must review this control before approval.,0.92
+E0032_02,D0032,C0032_02,updated,2025-04-22 14:00:00,Change Management Policy: The document owner must review this control before approval.,0.72
+E0032_03,D0032,C0032_03,updated,2025-05-02 02:00:00,Change Management Policy: All production changes require validation evidence before release.,0.96
+E0032_04,D0032,C0032_04,updated,2025-05-07 10:00:00,Change Management Policy: The document owner must review this control before approval.,0.98
+E0033_01,D0033,C0033_01,updated,2025-04-04 14:00:00,Privacy Request Runbook: Sensitive records must be classified before downstream processing.,0.98
+E0033_02,D0033,C0033_02,updated,2025-05-02 13:00:00,Privacy Request Runbook: Exceptions require approval from the owning department and platform team.,0.94
+E0033_03,D0033,C0033_03,reviewed,2025-03-16 00:00:00,Privacy Request Runbook: Access must follow least privilege and be reviewed quarterly.,0.93
+E0034_01,D0034,C0034_01,created,2025-05-09 06:00:00,Onboarding Checklist: Exceptions require approval from the owning department and platform team.,0.81
+E0034_02,D0034,C0034_02,reviewed,2025-05-03 02:00:00,Onboarding Checklist: The runbook must include escalation contacts and recovery steps.,0.89
+E0034_03,D0034,C0034_03,created,2025-05-11 10:00:00,Onboarding Checklist: Sensitive records must be classified before downstream processing.,0.75
+E0035_01,D0035,C0035_01,reviewed,2025-05-13 04:00:00,Customer Refund Policy: The process must be logged for audit and operational tracking.,0.82
+E0035_02,D0035,C0035_02,updated,2025-06-02 03:00:00,Customer Refund Policy: Access must follow least privilege and be reviewed quarterly.,0.93
+E0035_03,D0035,C0035_03,reviewed,2025-05-16 18:00:00,Customer Refund Policy: Access must follow least privilege and be reviewed quarterly.,0.78
+E0035_04,D0035,C0035_04,created,2025-05-15 06:00:00,Customer Refund Policy: Exceptions require approval from the owning department and platform team.,0.83
+E0036_01,D0036,C0036_01,reviewed,2025-02-06 07:00:00,Leave Management SOP: The process must be logged for audit and operational tracking.,0.85
+E0036_02,D0036,C0036_02,created,2025-03-13 03:00:00,Leave Management SOP: The document owner must review this control before approval.,0.89
+E0036_03,D0036,C0036_03,updated,2025-01-21 15:00:00,Leave Management SOP: The process must be logged for audit and operational tracking.,0.96
+E0036_04,D0036,C0036_04,created,2025-03-20 11:00:00,Leave Management SOP: Access must follow least privilege and be reviewed quarterly.,0.71
+E0036_05,D0036,C0036_05,created,2025-01-28 01:00:00,Leave Management SOP: The process must be logged for audit and operational tracking.,0.75
+E0036_06,D0036,C0036_06,reviewed,2025-02-13 16:00:00,Leave Management SOP: The runbook must include escalation contacts and recovery steps.,0.95
+E0037_01,D0037,C0037_01,created,2025-02-04 04:00:00,Cloud Security Standard: Access must follow least privilege and be reviewed quarterly.,0.71
+E0037_02,D0037,C0037_02,updated,2025-02-21 20:00:00,Cloud Security Standard: The document owner must review this control before approval.,0.97
+E0037_03,D0037,C0037_03,created,2025-02-09 11:00:00,Cloud Security Standard: Access must follow least privilege and be reviewed quarterly.,0.75
+E0037_04,D0037,C0037_04,created,2025-01-27 01:00:00,Cloud Security Standard: The runbook must include escalation contacts and recovery steps.,0.93
+E0037_05,D0037,C0037_05,reviewed,2025-02-09 03:00:00,Cloud Security Standard: Exceptions require approval from the owning department and platform team.,0.93
+E0038_01,D0038,C0038_01,updated,2025-04-13 01:00:00,Change Management Policy: All production changes require validation evidence before release.,0.79
+E0038_02,D0038,C0038_02,reviewed,2025-04-13 00:00:00,Change Management Policy: All production changes require validation evidence before release.,0.95
+E0038_03,D0038,C0038_03,created,2025-03-30 12:00:00,Change Management Policy: The process must be logged for audit and operational tracking.,0.91
+E0038_04,D0038,C0038_04,updated,2025-04-14 05:00:00,Change Management Policy: Requests must include a valid business justification and audit reference.,0.82
+E0038_05,D0038,C0038_05,created,2025-04-23 11:00:00,Change Management Policy: Exceptions require approval from the owning department and platform team.,0.83
+E0039_01,D0039,C0039_01,created,2025-04-18 11:00:00,Quarter Close SOP: Exceptions require approval from the owning department and platform team.,0.78
+E0039_02,D0039,C0039_02,updated,2025-04-15 12:00:00,Quarter Close SOP: The process must be logged for audit and operational tracking.,0.84
+E0039_03,D0039,C0039_03,updated,2025-04-17 01:00:00,Quarter Close SOP: The runbook must include escalation contacts and recovery steps.,0.98
+E0039_04,D0039,C0039_04,created,2025-04-12 19:00:00,Quarter Close SOP: Sensitive records must be classified before downstream processing.,0.97
+E0040_01,D0040,C0040_01,reviewed,2025-03-07 18:00:00,Contract Review SOP: Sensitive records must be classified before downstream processing.,0.76
+E0040_02,D0040,C0040_02,created,2025-03-06 12:00:00,Contract Review SOP: Exceptions require approval from the owning department and platform team.,0.8
+E0040_03,D0040,C0040_03,reviewed,2025-04-11 06:00:00,Contract Review SOP: The document owner must review this control before approval.,0.71
+E0040_04,D0040,C0040_04,reviewed,2025-04-18 10:00:00,Contract Review SOP: The runbook must include escalation contacts and recovery steps.,0.73
+E0040_05,D0040,C0040_05,updated,2025-04-19 20:00:00,Contract Review SOP: Sensitive records must be classified before downstream processing.,0.93
+E0040_06,D0040,C0040_06,updated,2025-04-02 07:00:00,Contract Review SOP: All production changes require validation evidence before release.,0.82
+E0041_01,D0041,C0041_01,created,2025-04-23 19:00:00,Change Management Policy: The runbook must include escalation contacts and recovery steps.,0.93
+E0041_02,D0041,C0041_02,created,2025-04-26 15:00:00,Change Management Policy: Requests must include a valid business justification and audit reference.,0.82
+E0041_03,D0041,C0041_03,reviewed,2025-03-28 13:00:00,Change Management Policy: The runbook must include escalation contacts and recovery steps.,0.81
+E0041_04,D0041,C0041_04,created,2025-04-07 01:00:00,Change Management Policy: Exceptions require approval from the owning department and platform team.,0.71
+E0041_05,D0041,C0041_05,created,2025-05-04 10:00:00,Change Management Policy: Requests must include a valid business justification and audit reference.,0.93
+E0041_06,D0041,C0041_06,created,2025-04-23 16:00:00,Change Management Policy: Exceptions require approval from the owning department and platform team.,0.96
+E0042_01,D0042,C0042_01,created,2025-02-20 11:00:00,Customer Refund Policy: Access must follow least privilege and be reviewed quarterly.,0.88
+E0042_02,D0042,C0042_02,created,2025-03-08 19:00:00,Customer Refund Policy: The runbook must include escalation contacts and recovery steps.,0.78
+E0042_03,D0042,C0042_03,created,2025-03-04 16:00:00,Customer Refund Policy: The runbook must include escalation contacts and recovery steps.,0.98
+E0042_04,D0042,C0042_04,updated,2025-03-25 08:00:00,Customer Refund Policy: The process must be logged for audit and operational tracking.,0.88
+E0043_01,D0043,C0043_01,reviewed,2025-04-08 08:00:00,Incident Response Runbook: The document owner must review this control before approval.,0.73
+E0043_02,D0043,C0043_02,reviewed,2025-05-22 11:00:00,Incident Response Runbook: The runbook must include escalation contacts and recovery steps.,0.98
+E0043_03,D0043,C0043_03,updated,2025-05-01 18:00:00,Incident Response Runbook: Requests must include a valid business justification and audit reference.,0.9
+E0043_04,D0043,C0043_04,updated,2025-05-02 20:00:00,Incident Response Runbook: All production changes require validation evidence before release.,0.95
+E0043_05,D0043,C0043_05,updated,2025-04-22 11:00:00,Incident Response Runbook: All production changes require validation evidence before release.,0.87
+E0043_06,D0043,C0043_06,reviewed,2025-05-16 02:00:00,Incident Response Runbook: Exceptions require approval from the owning department and platform team.,0.83
+E0044_01,D0044,C0044_01,reviewed,2025-05-12 01:00:00,Privacy Request Runbook: Access must follow least privilege and be reviewed quarterly.,0.76
+E0044_02,D0044,C0044_02,created,2025-05-05 13:00:00,Privacy Request Runbook: All production changes require validation evidence before release.,0.82
+E0044_03,D0044,C0044_03,created,2025-04-03 15:00:00,Privacy Request Runbook: The document owner must review this control before approval.,0.77
+E0045_01,D0045,C0045_01,created,2025-05-27 04:00:00,Expense Approval Standard: The runbook must include escalation contacts and recovery steps.,0.76
+E0045_02,D0045,C0045_02,reviewed,2025-04-28 00:00:00,Expense Approval Standard: The process must be logged for audit and operational tracking.,0.97
+E0045_03,D0045,C0045_03,reviewed,2025-04-29 14:00:00,Expense Approval Standard: Exceptions require approval from the owning department and platform team.,0.73
+E0045_04,D0045,C0045_04,created,2025-06-09 08:00:00,Expense Approval Standard: Access must follow least privilege and be reviewed quarterly.,0.82
+E0045_05,D0045,C0045_05,reviewed,2025-04-23 20:00:00,Expense Approval Standard: All production changes require validation evidence before release.,0.94
+E0046_01,D0046,C0046_01,created,2025-02-18 01:00:00,Compliance Evidence Standard: Sensitive records must be classified before downstream processing.,0.85
+E0046_02,D0046,C0046_02,created,2025-03-03 05:00:00,Compliance Evidence Standard: Requests must include a valid business justification and audit reference.,0.72
+E0046_03,D0046,C0046_03,created,2025-03-27 17:00:00,Compliance Evidence Standard: The process must be logged for audit and operational tracking.,0.89
+E0047_01,D0047,C0047_01,reviewed,2025-03-02 01:00:00,Contract Renewal Checklist: The runbook must include escalation contacts and recovery steps.,0.99
+E0047_02,D0047,C0047_02,reviewed,2025-02-24 00:00:00,Contract Renewal Checklist: Sensitive records must be classified before downstream processing.,0.81
+E0047_03,D0047,C0047_03,created,2025-03-20 14:00:00,Contract Renewal Checklist: The runbook must include escalation contacts and recovery steps.,0.72
+E0047_04,D0047,C0047_04,created,2025-02-04 03:00:00,Contract Renewal Checklist: The document owner must review this control before approval.,0.78
+E0047_05,D0047,C0047_05,reviewed,2025-02-11 08:00:00,Contract Renewal Checklist: Access must follow least privilege and be reviewed quarterly.,0.91
+E0048_01,D0048,C0048_01,created,2025-05-24 08:00:00,Backup Restore SOP: The process must be logged for audit and operational tracking.,0.96
+E0048_02,D0048,C0048_02,updated,2025-06-30 10:00:00,Backup Restore SOP: Sensitive records must be classified before downstream processing.,0.76
+E0048_03,D0048,C0048_03,updated,2025-06-21 07:00:00,Backup Restore SOP: The runbook must include escalation contacts and recovery steps.,0.81
